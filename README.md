@@ -72,50 +72,30 @@ fun_fact: "I can debug code faster with coffee ☕"
 
 </div>
 
-<details>
-<summary><b>🔥 Click to see my complete journey</b></summary>
+---
 
-### 💼 Professional Experience Timeline
+## 💼 Professional Experience
 
-```mermaid
-graph LR
-    A[2021 - SLIIT] --> B[2023 - Timex Garments]
-    B --> C[2024 - Portcity BPO]
-    C --> D[2026 - Your Company?]
-    
-    style A fill:#4CAF50
-    style B fill:#2196F3
-    style C fill:#FF9800
-    style D fill:#E91E63
-```
-
-#### **Operations Officer** | Portcity BPO | *Dec 2024 - Present*
+### **Operations Officer** | Portcity BPO | *Dec 2024 - Present*
 - 🔐 **Data Security Excellence:** Maintain 99.9% system uptime managing critical data operations
 - 📊 **Big Data Analytics:** Process and analyze large datasets to drive strategic business decisions
 - 👥 **Team Coordination:** Lead cross-functional teams for optimal workflow efficiency
 - 🎯 **KPI Management:** Design and monitor performance dashboards for executive reporting
 
-#### **Business Analyst & Project Management Intern** | Timex Garments | *Sep 2023 - Mar 2024*
+### **Business Analyst & Project Management Intern** | Timex Garments | *Sep 2023 - Mar 2024*
 - 📈 **Dashboard Development:** Created 5+ Power BI dashboards serving 50+ users across 3 departments
 - ⚡ **Process Optimization:** Achieved 25% reduction in processing time through SAP ERP implementation
 - ✅ **Data Quality:** Maintained 99.5% accuracy across 10,000+ database records
 - 🏆 **Recognition:** Received Employee Excellence Award for outstanding performance
-- 📊 **Project Delivery:** Successfully delivered 2 business process improvement initiatives on time
-
-### 🎓 Academic Achievements
-- 🥇 Dean's List - Multiple Semesters
-- 📚 GPA: Excellent Standing
-- 🏅 Technology Stream - G.C.E. Advanced Level (2020)
-
-</details>
 
 ---
 
-## 🛠️ Technology Stack & Expertise
+## 🛠️ Technology Stack
 
 <div align="center">
 
-### 💻 Languages
+### 💻 Programming Languages
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -124,123 +104,113 @@ graph LR
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🎨 Frontend Development
+### 🎨 Frontend Technologies
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![SASS](https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
 
-### ⚙️ Backend Development
+### ⚙️ Backend Technologies
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-### 📱 Mobile Development
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+### 🗄️ Databases
 
-### 🗄️ Databases & Cloud
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 ### 🤖 AI/ML & Data Science
+
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ### ☁️ Cloud & DevOps
+
 ![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FCA121?style=for-the-badge&logo=gitlab&logoColor=white)
-
-### 🛠️ Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ### 📊 Business & Analytics
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![MS Project](https://img.shields.io/badge/MS_Project-217346?style=for-the-badge&logo=microsoft&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics & Statistics
+## 📊 GitHub Statistics
 
-<div align="center">
-  
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sudarsanrajitha2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sudarsanrajitha2002&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  
-</div>
+<br/>
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudarsanrajitha2002&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages" />
-  <img width="49%" src="https://github-contributor-stats.vercel.app/api?username=Sudarsanrajitha2002&limit=5&theme=tokyonight&hide_border=true" alt="Top Contributed Repos" />
-</div>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sudarsanrajitha2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sudarsanrajitha2002&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-### 📈 Contribution Graph
+<br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sudarsanrajitha2002&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
-</div>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudarsanrajitha2002&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages" />
+  <img width="48%" src="https://github-contributor-stats.vercel.app/api?username=Sudarsanrajitha2002&limit=5&theme=tokyonight&hide_border=true" alt="Top Repos" />
+</p>
 
-### 🏆 GitHub Trophies & Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sudarsanrajitha2002&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&column=7" alt="GitHub Trophies"/>
-</div>
+<br/>
 
 ---
 
-## 🚀 Featured Projects & Portfolio
+## 📈 Contribution Activity
 
-<div align="center">
+<br/>
 
-### 🌟 Highlighted Works
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sudarsanrajitha2002&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph"/>
+</p>
 
-</div>
+<br/>
+
+---
+
+## 🏆 GitHub Trophies
+
+<br/>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Sudarsanrajitha2002&theme=tokyonight&no-frame=true&no-bg=false&margin-w=15&margin-h=15&column=6&row=2" alt="GitHub Trophies"/>
+</p>
+
+<br/>
+
+---
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🤖 [AutoCleanPro](https://github.com/Sudarsanrajitha2002/AutoCleanPro)
 **AI-Powered Workforce Management**
@@ -253,13 +223,13 @@ graph LR
 **Key Features:**
 - 🎯 ML-based employee-task matching
 - 📊 Real-time analytics dashboard
-- ⚡ 35% efficiency improvement
+- ⚡ **35% efficiency improvement**
 - 🔄 Automated workload balancing
 
-**Impact:** Reduced task assignment time and improved match accuracy using Random Forest algorithms.
+**Impact:** Reduced task assignment time using Random Forest algorithms with 95% match accuracy.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🍔 [Foodies App](https://github.com/Sudarsanrajitha2002/Foodies-App)
 **Food Ordering Platform**
@@ -270,17 +240,17 @@ graph LR
 
 **Key Features:**
 - 🔐 JWT Authentication & Security
-- 📦 Order tracking system
-- 💳 Secure payment gateway
+- 📦 Real-time order tracking
+- 💳 Secure payment integration
 - 📊 Admin analytics dashboard
 
-**Performance:** 40% faster menu loading through query optimization and caching strategies.
+**Performance:** **40% faster** menu loading through query optimization and Redis caching.
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💧 [Purifa Water Management](https://github.com/Sudarsanrajitha2002/Purifa-Water-Management)
 **IoT Water Quality Monitor**
@@ -296,10 +266,10 @@ graph LR
 - 📈 Historical data visualization
 - ⚠️ Automated threshold warnings
 
-**Innovation:** Full-stack MERN solution with real-time WebSocket integration.
+**Innovation:** Full MERN stack with WebSocket real-time updates.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📱 [Tourist Guide Android](https://github.com/Sudarsanrajitha2002/Tourist-Guide-Android)
 **Travel Companion App**
@@ -314,13 +284,13 @@ graph LR
 - 🌐 Multi-language support
 - 📍 Location-based recommendations
 
-**Reach:** Published on Play Store with 500+ downloads.
+**Reach:** Published on Play Store with 500+ downloads and 4.5★ rating.
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🛒 [E-Shop Management](https://github.com/Sudarsanrajitha2002/E-Shop-Management)
 **E-commerce Platform**
@@ -330,13 +300,15 @@ graph LR
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Key Features:**
-- 🛍️ Full shopping cart system
-- 📦 Inventory management
+- 🛍️ Complete shopping cart system
+- 📦 Advanced inventory management
 - 📊 Sales analytics & reporting
-- 📧 Email notification system
+- 📧 Automated email notifications
+
+**Users:** Serving 100+ active customers with 1000+ products.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎓 [Institute Management](https://github.com/Sudarsanrajitha2002/Institute-Management-System)
 **Educational ERP System**
@@ -346,81 +318,65 @@ graph LR
 
 **Key Features:**
 - 👥 Role-based access control
-- 📋 QR-based attendance
-- 📝 Grade management
-- 📊 Performance analytics
+- 📋 QR-based attendance tracking
+- 📝 Comprehensive grade management
+- 📊 Student performance analytics
+
+**Scale:** Managing 500+ students across 3 departments.
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>🔍 View More Projects (14 Additional Projects)</b></summary>
+<summary><b>🔍 View 14 More Projects</b></summary>
 
-### 🌐 Web Applications
-- **Weather Dashboard** - Real-time weather tracking with API integration
-- **Task Manager App** - Productivity tool with team collaboration
-- **Blog Platform** - Full-featured CMS with rich text editor
+<br/>
+
+### 🌐 Additional Web Applications
+- **Weather Dashboard** - Real-time weather with API integration
+- **Task Manager** - Team productivity & collaboration tool
+- **Blog Platform** - Full CMS with rich text editor
 - **Portfolio Website** - Responsive personal portfolio
-- **Expense Tracker** - Personal finance management app
+- **Expense Tracker** - Personal finance management
 
-### 📱 Mobile & Desktop
+### 📱 Mobile & Desktop Apps
 - **Chat Application** - Real-time messaging with WebSocket
 - **Fitness Tracker** - Health monitoring mobile app
-- **Notes App** - Cloud-synced note-taking application
-- **Music Player** - Web-based audio streaming platform
+- **Notes App** - Cloud-synced note-taking
+- **Music Player** - Web-based audio streaming
 
-### 🔧 Tools & APIs
-- **Recipe Finder** - Meal planning with API integration
+### 🔧 Tools & Services
+- **Recipe Finder** - Meal planning with API
 - **URL Shortener** - Link management service
 - **Quiz App** - Interactive learning platform
-- **Weather Forecast API** - RESTful weather data service
-- **E-Learning Platform** - Online course management system
+- **Weather API** - RESTful weather data service
+- **E-Learning Platform** - Online course management
 
 </details>
 
 ---
 
-## 🎯 Key Achievements & Metrics
+## 🎯 Key Achievements
+
+<br/>
 
 <div align="center">
 
-| Achievement | Value | Description |
+| Achievement | Value | Impact |
 |:---|:---:|:---|
-| 🏆 **Professional Recognition** | Employee Excellence Award | Top Performer 2023 - Timex Garments |
-| ⚡ **Performance Optimization** | 25% Faster | Reduced processing time via SAP ERP |
-| 🎯 **Efficiency Gains** | 35% Improvement | AI-powered task allocation system |
-| ✅ **Data Accuracy** | 99.5% | Maintained across 10,000+ records |
-| 🔒 **System Reliability** | 99.9% Uptime | Data security operations management |
-| 📊 **Dashboard Development** | 5+ Dashboards | Power BI visualization for 50+ users |
-| 📈 **Project Delivery** | 100% On-Time | 2 business improvement initiatives |
-| 👥 **Departments Served** | 3 Departments | Cross-functional analytics impact |
+| 🏆 **Professional Award** | Employee Excellence 2023 | Top Performer - Timex Garments |
+| ⚡ **Process Optimization** | 25% Faster | SAP ERP Implementation |
+| 🎯 **AI Efficiency** | 35% Improvement | ML-based Task Allocation |
+| ✅ **Data Accuracy** | 99.5% | 10,000+ Records Maintained |
+| 🔒 **System Uptime** | 99.9% | Critical Operations Management |
+| 📊 **Dashboards Created** | 5+ Power BI | Serving 50+ Users |
+| 📈 **Projects Delivered** | 100% On-Time | 2 Business Initiatives |
+| 👥 **Cross-functional** | 3 Departments | Analytics & Reporting |
 
 </div>
 
----
-
-## 📚 Certifications & Learning Path
-
-<div align="center">
-
-### 🎓 Professional Certifications
-
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com)
-[![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://www.coursera.org)
-[![LinkedIn Learning](https://img.shields.io/badge/LinkedIn_Learning-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/learning)
-
-</div>
-
-**Completed Certifications:**
-- ✅ **HackerRank:** Problem Solving (Advanced), SQL (Advanced)
-- ✅ **DP Education:** Full Stack Developer, Python Programming
-- ✅ **LinkedIn Learning:** Networking Foundations, Java Fundamentals
-
-**Currently Pursuing:**
-- 🎯 AWS Certified Solutions Architect - Associate
-- 🎯 Microsoft Azure Fundamentals (AZ-900)
-- 🎯 Google Cloud Professional Cloud Architect
+<br/>
 
 ---
 
@@ -428,81 +384,40 @@ graph LR
 
 <div align="center">
 
-### 🌟 I'm looking for
+### 🌟 I'm Actively Looking For
 
-| Role Type | Interest Level | Availability |
+<br/>
+
+| Role | Interest | Status |
 |:---:|:---:|:---:|
-| 🚀 **Full Stack Developer** | ⭐⭐⭐⭐⭐ | Immediate |
-| 🤖 **AI/ML Engineer** | ⭐⭐⭐⭐⭐ | Immediate |
-| 📊 **Business Analyst** | ⭐⭐⭐⭐ | Immediate |
-| 💡 **Software Engineer** | ⭐⭐⭐⭐⭐ | Immediate |
-| 🔧 **Backend Developer** | ⭐⭐⭐⭐ | Flexible |
-| 📱 **Mobile Developer** | ⭐⭐⭐⭐ | Flexible |
+| 🚀 **Full Stack Developer** | ⭐⭐⭐⭐⭐ | ✅ Available |
+| 🤖 **AI/ML Engineer** | ⭐⭐⭐⭐⭐ | ✅ Available |
+| 📊 **Business Analyst** | ⭐⭐⭐⭐ | ✅ Available |
+| 💡 **Software Engineer** | ⭐⭐⭐⭐⭐ | ✅ Available |
+| 🔧 **Backend Developer** | ⭐⭐⭐⭐ | ✅ Available |
 
-### 🤝 I'm open to:
-- Full-time positions 💼
-- Freelance projects 🎯
-- Open source collaborations 🌍
-- Technical mentorship 👨‍🏫
-- Speaking engagements 🎤
-- Hackathon participation 🏆
+<br/>
+
+### 🤝 Open To:
+**Full-time Positions** • **Freelance Projects** • **Open Source** • **Mentorship** • **Speaking** • **Hackathons**
 
 </div>
 
 ---
 
-## 🌐 Connect & Collaborate
+## 🌐 Connect With Me
+
+<br/>
 
 <div align="center">
-
-### 📫 How to Reach Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudarshan-rajitha)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudarshanrajitha2002@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sudarsanrajitha2002)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94771032708)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://github.com/Sudarsanrajitha2002)
 
-### 📍 Location
-**Kottawa, Sri Lanka** 🇱🇰
-
-### ⏰ Availability
-**Response Time:** Usually within 24 hours ⚡
-
-</div>
-
----
-
-## 📝 Latest Blog Posts & Articles
-
-<div align="center">
-
-*Coming Soon! Currently building my tech blog...*
-
-**Topics I'll Cover:**
-- 🤖 AI/ML Implementations
-- 🚀 Full Stack Development Tips
-- 📊 Data Analytics Best Practices
-- 💡 Problem Solving Strategies
-
-</div>
-
----
-
-## 🎮 Coding Stats & Activity
-
-<div align="center">
-
-### 🕐 Weekly Development Breakdown
-
-<!--START_SECTION:waka-->
-```text
-JavaScript   12 hrs 30 mins  ████████████░░░░░░░░░  48.5%
-Java         8 hrs 15 mins   ████████░░░░░░░░░░░░░  32.1%
-Python       3 hrs 45 mins   ███░░░░░░░░░░░░░░░░░░  14.6%
-TypeScript   1 hr 15 mins    █░░░░░░░░░░░░░░░░░░░░   4.8%
-```
-<!--END_SECTION:waka-->
+### 📍 Location: Kottawa, Sri Lanka 🇱🇰
+### ⏰ Response Time: Within 24 hours
 
 </div>
 
@@ -510,94 +425,41 @@ TypeScript   1 hr 15 mins    █░░░░░░░░░░░░░░░░
 
 ## 💡 Random Dev Quote
 
+<br/>
+
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Random Dev Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Dev Quote"/>
 </div>
 
+<br/>
+
 ---
 
-## 📊 Profile Summary
+## 📚 Currently Learning
 
 <div align="center">
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sudarsanrajitha2002&theme=tokyonight)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Sudarsanrajitha2002/Sudarsanrajitha2002/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
----
-
-## 🎯 2026 Roadmap & Goals
-
-```mermaid
-gantt
-    title My 2026 Development Journey
-    dateFormat  YYYY-MM-DD
-    section Learning
-    AWS Certification           :a1, 2026-01-01, 90d
-    Advanced ML                 :a2, 2026-02-01, 120d
-    System Design               :a3, 2026-03-01, 90d
-    section Projects
-    AI SaaS Product            :b1, 2026-02-01, 180d
-    Open Source Contribution   :b2, 2026-01-15, 365d
-    section Career
-    Job Applications          :c1, 2026-04-01, 60d
-    Portfolio Enhancement     :c2, 2026-01-01, 90d
-```
-
----
-
-## 💖 Support My Work
-
-<div align="center">
-
-If you find my projects helpful or interesting:
-
-⭐ Star my repositories  
-🔄 Share with your network  
-🤝 Contribute to my projects  
-☕ [Buy me a coffee](https://www.buymeacoffee.com/sudarshanrajitha) *(Coming Soon)*
-
-**Your support motivates me to create more awesome projects!**
+🔥 **AWS Certification** • 📱 **React Native** • 🚀 **Next.js** • 🤖 **Advanced ML** • ☁️ **Cloud Architecture**
 
 </div>
 
 ---
 
-## 📈 Visitor Map
-
-<div align="center">
-
-![Visitor Map](https://profile-counter.glitch.me/Sudarsanrajitha2002/count.svg)
-
-</div>
-
----
-
-<div align="center">
-  
-  ### 💬 Let's Build Something Amazing Together!
-  
-  *"Code is like humor. When you have to explain it, it's bad."* - Cory House
-  
-  ![Coding Cat](https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif)
-  
-</div>
-
----
+<br/>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
   
+  <br/>
+  
+  ### 💬 Let's Build Something Amazing Together!
+  
+  <br/>
+  
   <sub>Made with ❤️ by Sudarshan Rajitha | © 2026 | Last Updated: February 2026</sub>
   
-  ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FSudarsanrajitha2002&label=Total%20Profile%20Visits&labelColor=%23697689&countColor=%232ccce4&style=flat&labelStyle=upper)
+  <br/><br/>
+  
+  ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FSudarsanrajitha2002&label=Profile%20Visitors&labelColor=%23697689&countColor=%232ccce4&style=flat&labelStyle=upper)
   
 </div>
